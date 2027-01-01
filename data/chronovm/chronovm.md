@@ -4,7 +4,7 @@ ChronoVM runs hardware-isolated Linux 6.12 KVM microVMs on bare-metal AMD EPYC Z
 
 ## Pricing
 
-Freemium. Includes a Free Starter tier ($0/mo with $5 credit, no credit card, 2 concurrent 4-vCPU microVMs) plus a zero-browser autonomous agent trial endpoint ($0.25 / 24h). Paid plans start at Builder ($29/mo with $30 credit) and Pro ($149/mo with $150 credit). Active usage is $0.00375/vCPU-hr ($0.015/hr for 4 vCPU / 8 GiB) and $0.00/hr while paused or frozen.
+Freemium. Includes a Free Starter tier ($0/mo with $5 credit, no credit card, 2 concurrent 4-vCPU microVMs) plus a 24-hour trial key with $0.25 credit that needs no sign-up. Paid plans start at Builder ($29/mo with $30 credit) and Pro ($149/mo with $150 credit). Active usage is $0.00375/vCPU-hr ($0.015/hr for 4 vCPU / 8 GiB) and $0.00/hr while paused or frozen.
 
 ## Links
 
